@@ -10,7 +10,7 @@
 
 <br />
 
-[![Email](https://img.shields.io/badge/Email-yithilakarathna%40gmail.com-38B6FF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yithilakarathna@gmail.com)
+[![Send Message](https://img.shields.io/badge/Contact-Send%20a%20Message-38B6FF?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=yithilakarathna@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Iksura--Thilakarathna-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Iksura-Thilakarathna)
 [![Location](https://img.shields.io/badge/Colombo-Sri%20Lanka-0EA5E9?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
 
@@ -63,7 +63,7 @@ I'm an **Information Systems undergraduate** based in **Colombo, Sri Lanka**, fo
 ### GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Iksura-Thilakarathna&show_icons=true&theme=transparent&hide_border=true&title_color=38B6FF&icon_color=38B6FF&text_color=888888" alt="GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Iksura-Thilakarathna&show_icons=true&hide=stars&theme=transparent&hide_border=true&title_color=38B6FF&icon_color=38B6FF&text_color=888888" alt="GitHub Stats" height="165" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Iksura-Thilakarathna&theme=transparent&hide_border=true&title_color=38B6FF&icon_color=38B6FF&text_color=888888" alt="GitHub Streak" height="165" />
 </div>
 
@@ -71,7 +71,7 @@ I'm an **Information Systems undergraduate** based in **Colombo, Sri Lanka**, fo
 
 <div align="center">
   <sub>Have a project in mind or want to collaborate?</sub><br /><br />
-  <a href="mailto:yithilakarathna@gmail.com">
-    <img src="https://img.shields.io/badge/Let's_Talk-yithilakarathna%40gmail.com-38B6FF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Me" />
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=yithilakarathna@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Send%20a%20Message-38B6FF?style=for-the-badge&logo=gmail&logoColor=white" alt="Send a Message on Gmail" />
   </a>
 </div>
