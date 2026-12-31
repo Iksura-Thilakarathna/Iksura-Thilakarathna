@@ -63,7 +63,6 @@ I'm an **Information Systems undergraduate** based in **Colombo, Sri Lanka**, fo
 ### GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Iksura-Thilakarathna&show_icons=true&hide=stars&theme=transparent&hide_border=true&title_color=38B6FF&icon_color=38B6FF&text_color=888888" alt="GitHub Stats" height="165" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Iksura-Thilakarathna&theme=transparent&hide_border=true&title_color=38B6FF&icon_color=38B6FF&text_color=888888" alt="GitHub Streak" height="165" />
 </div>
 
