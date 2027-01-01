@@ -1,0 +1,25 @@
+name: Refresh Streak Stats Cache
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  purge-camo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Purge GitHub Camo cache for streak stats
+        run: |
+          sleep 5
+          camo_url=$(curl -fsSL "https://github.com/Iksura-Thilakarathna" | grep -oE 'https://camo\.githubusercontent\.com/[^" ]+' | grep '73747265616b' | head -n 1 || true)
+          if [ -n "$camo_url" ]; then
+            curl -fsSL -X PURGE "$camo_url"
+            curl -fsSL -o /dev/null "$camo_url"
+          else
+            echo "Streak stats Camo URL not found; skipping."
+          fi
